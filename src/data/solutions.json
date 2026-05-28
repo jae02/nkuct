@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "semiconductor",
+    "title": "반도체 장비 소화",
+    "titleEn": "Semiconductor Equipment",
+    "icon": "Cpu",
+    "shortDescription": "CVD, Etching, Diffusion 등 반도체 핵심 장비의 화재를 0.3초 내에 감지·진압합니다.",
+    "description": "반도체 FAB의 CVD, Etching, Diffusion, Ion Implant 등 핵심 공정 장비에서 발생하는 화재를 FM 인증 자동소화 시스템으로 0.3초 내에 감지하고 진압합니다. 고순도 CO₂ 약제를 사용하여 잔여물 없이 장비를 보호하며, 생산라인 다운타임을 최소화합니다.",
+    "keyPoints": [
+      "FM Approved 자동소화 시스템",
+      "0.3초 이내 화재 감지 및 진압",
+      "고순도 CO₂ — 장비 손상 ZERO",
+      "삼성·SK Hynix·LG 300+ FAB 납품"
+    ],
+    "relatedProducts": ["cabinex-200", "cabinex-500", "fd-uv3"],
+    "stats": {
+      "detectionTime": "0.3초",
+      "installedFabs": "300+",
+      "uptime": "99.99%"
+    }
+  },
+  {
+    "slug": "display",
+    "title": "디스플레이 라인",
+    "titleEn": "Display / FPD",
+    "icon": "Monitor",
+    "shortDescription": "OLED·LCD 대형 패널 생산라인의 화재 방호 솔루션.",
+    "description": "OLED, LCD 등 대형 디스플레이 패널 생산라인의 특수 환경에 맞춘 화재 방호 솔루션입니다. 대형 장비의 넓은 내부 공간에 최적화된 노즐 배치와 약제 분사 설계로 효과적인 소화 성능을 보장합니다.",
+    "keyPoints": [
+      "대형 디스플레이 장비 전용 설계",
+      "최적화된 노즐 배치 시스템",
+      "BOE·LG Display 납품 실적",
+      "24/7 원격 모니터링 지원"
+    ],
+    "relatedProducts": ["cabinex-500", "fd-ir2", "cp-nkt300"],
+    "stats": {
+      "detectionTime": "0.3초",
+      "coverage": "100%",
+      "clients": "50+"
+    }
+  },
+  {
+    "slug": "ess",
+    "title": "ESS 화재 방호",
+    "titleEn": "Energy Storage System",
+    "icon": "Battery",
+    "shortDescription": "에너지저장장치(ESS) 배터리 화재 전용 방호 시스템.",
+    "description": "리튬이온 배터리 기반 ESS의 열폭주 화재를 조기에 감지하고 확산을 방지하는 전용 방호 시스템입니다. 배터리 모듈 단위의 정밀 감지와 자동 소화로 대형 사고를 예방합니다.",
+    "keyPoints": [
+      "배터리 열폭주 조기 감지",
+      "모듈 단위 정밀 방호",
+      "국내 ESS 화재 안전 기준 준수",
+      "24시간 실시간 모니터링"
+    ],
+    "relatedProducts": ["fd-ir2", "hd-rtd100", "cp-nkt300"],
+    "stats": {
+      "detectionTime": "0.5초",
+      "prevention": "99.9%",
+      "monitoring": "24/7"
+    }
+  },
+  {
+    "slug": "cleanroom",
+    "title": "클린룸 통합 방재",
+    "titleEn": "Cleanroom Integration",
+    "icon": "Shield",
+    "shortDescription": "클린룸 전체 구역의 통합 화재 감시·소화 시스템.",
+    "description": "반도체·디스플레이 FAB의 클린룸 전체를 아우르는 통합 방재 시스템입니다. Zone별 독립 감시와 통합 제어로 클린룸 환경을 최적으로 보호하며, SCADA 시스템과의 연동으로 중앙 관제를 지원합니다.",
+    "keyPoints": [
+      "Zone별 독립 감시 및 제어",
+      "SCADA 시스템 연동",
+      "클린룸 등급 유지 설계",
+      "통합 관제 대시보드"
+    ],
+    "relatedProducts": ["cabinex-500", "fd-uv3", "cp-nkt300"],
+    "stats": {
+      "zones": "300+",
+      "integration": "SCADA",
+      "uptime": "99.99%"
+    }
+  },
+  {
+    "slug": "exhaust",
+    "title": "배기덕트 소화",
+    "titleEn": "Exhaust Duct System",
+    "icon": "Wind",
+    "shortDescription": "배기덕트 내 화재 확산을 차단하는 전용 소화 시스템.",
+    "description": "반도체 공정의 배기덕트는 가연성 부산물이 축적되어 화재 위험이 높습니다. 덕트 전용 소화 시스템으로 화재 확산을 초기에 차단하고, 인접 장비와 클린룸의 피해를 방지합니다.",
+    "keyPoints": [
+      "덕트 내부 화재 조기 감지",
+      "화재 확산 차단 설계",
+      "가연성 부산물 축적 구간 집중 방호",
+      "자동·수동 겸용 시스템"
+    ],
+    "relatedProducts": ["cabinex-duct", "hd-rtd100", "fd-uv3"],
+    "stats": {
+      "detectionTime": "0.5초",
+      "coverage": "100%",
+      "systems": "500+"
+    }
+  }
+]

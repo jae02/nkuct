@@ -1,26 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
 @import "tailwindcss";
 
+/* ─── NK UCT Design System — NKT-Inspired Light Theme ─── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core palette — Light / Professional */
+  --nkt-red: hsl(0, 90%, 45%);
+  --nkt-red-light: hsl(0, 85%, 55%);
+  --nkt-red-dark: hsl(0, 90%, 35%);
+  --nkt-red-rgb: 204, 18, 18;
+
+  --dark-bar: hsl(30, 5%, 26%);
+  --dark-bar-rgb: 69, 65, 61;
+
+  --gray-900: hsl(0, 0%, 10%);
+  --gray-800: hsl(0, 0%, 15%);
+  --gray-700: hsl(0, 0%, 25%);
+  --gray-600: hsl(0, 0%, 35%);
+  --gray-500: hsl(0, 0%, 50%);
+  --gray-400: hsl(0, 0%, 65%);
+  --gray-300: hsl(0, 0%, 78%);
+  --gray-200: hsl(0, 0%, 88%);
+  --gray-100: hsl(0, 0%, 94%);
+  --gray-50: hsl(220, 20%, 97%);
+  --white: hsl(0, 0%, 100%);
+
+  /* Surfaces */
+  --background: var(--white);
+  --foreground: var(--gray-900);
+  --surface-card: hsla(0, 0%, 100%, 0.95);
+  --surface-muted: var(--gray-50);
+  --surface-dark: var(--dark-bar);
+
+  /* Borders */
+  --border-subtle: hsla(0, 0%, 0%, 0.06);
+  --border-default: hsla(0, 0%, 0%, 0.12);
+  --border-strong: hsla(0, 0%, 0%, 0.2);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px hsla(0, 0%, 0%, 0.06), 0 1px 2px hsla(0, 0%, 0%, 0.04);
+  --shadow-md: 0 4px 12px hsla(0, 0%, 0%, 0.08);
+  --shadow-lg: 0 8px 30px hsla(0, 0%, 0%, 0.1);
+
+  /* Certification accents */
+  --cert-fm-bg: hsl(215, 80%, 95%);
+  --cert-fm-text: hsl(215, 70%, 45%);
+  --cert-fm-border: hsl(215, 60%, 80%);
+  --cert-kfi-bg: hsl(38, 90%, 94%);
+  --cert-kfi-text: hsl(30, 80%, 40%);
+  --cert-kfi-border: hsl(38, 70%, 78%);
+  --cert-ul-bg: hsl(145, 50%, 93%);
+  --cert-ul-text: hsl(145, 55%, 35%);
+  --cert-ul-border: hsl(145, 40%, 75%);
+
+  /* Spacing */
+  --container-max: 1280px;
+  --container-padding: 2rem;
+  --section-gap: 6rem;
+  --nav-height: 80px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 150ms var(--ease-out-expo);
+  --transition-base: 300ms var(--ease-out-expo);
+  --transition-slow: 500ms var(--ease-out-expo);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* ─── Tailwind v4 Theme Registration ─── */
+@theme {
+  --color-nkt-red: var(--nkt-red);
+  --color-nkt-red-light: var(--nkt-red-light);
+  --color-nkt-red-dark: var(--nkt-red-dark);
+  --color-dark-bar: var(--dark-bar);
+  --color-nk-gray-900: var(--gray-900);
+  --color-nk-gray-800: var(--gray-800);
+  --color-nk-gray-700: var(--gray-700);
+  --color-nk-gray-600: var(--gray-600);
+  --color-nk-gray-500: var(--gray-500);
+  --color-nk-gray-400: var(--gray-400);
+  --color-nk-gray-300: var(--gray-300);
+  --color-nk-gray-200: var(--gray-200);
+  --color-nk-gray-100: var(--gray-100);
+  --color-nk-gray-50: var(--gray-50);
+  --color-nk-white: var(--white);
+  --color-surface-card: var(--surface-card);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-dark: var(--surface-dark);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
+  --color-border-strong: var(--border-strong);
+  --color-success-green: hsl(145, 55%, 40%);
+  --color-safety-amber: hsl(38, 90%, 50%);
+
+  --font-sans: 'Pretendard Variable', 'Pretendard', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Inter', 'Pretendard', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ─── Global Resets & Base ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Pretendard font imported at the top of the file */
+
+/* ─── Scrollbar Styling ─── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gray-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nkt-red);
+}
+
+/* ─── Selection ─── */
+::selection {
+  background: hsla(0, 90%, 45%, 0.15);
+  color: var(--gray-900);
+}
+
+/* ─── Utility Classes ─── */
+.container-nk {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+.glass-panel {
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .glass-panel {
+    padding: 2rem;
+  }
+}
+
+.glass-card {
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .glass-card {
+    padding: 2rem;
+  }
+}
+
+.glass-card:hover {
+  border-color: var(--border-default);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--nkt-red), var(--nkt-red-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(hsla(0, 0%, 0%, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, hsla(0, 0%, 0%, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Dark product bar — NKT-inspired */
+.bg-dark-bar {
+  background: var(--dark-bar);
+  color: var(--white);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  background: var(--nkt-red);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  box-shadow: 0 2px 8px hsla(0, 90%, 45%, 0.25);
+}
+
+.btn-primary:hover {
+  background: var(--nkt-red-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px hsla(0, 90%, 45%, 0.3);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  background: transparent;
+  color: var(--gray-700);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.btn-secondary:hover {
+  border-color: var(--nkt-red);
+  color: var(--nkt-red);
+  background: hsla(0, 90%, 45%, 0.04);
+  transform: translateY(-1px);
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* ─── Forms ─── */
+.input-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: hsla(0, 0%, 94%, 0.8);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  color: var(--gray-700);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input-field::placeholder {
+  color: var(--gray-400);
+}
+
+.input-field:focus {
+  border-color: var(--nkt-red);
+  background: var(--white);
+}
+
+/* ─── Certification Badge Colors ─── */
+.badge-fm {
+  background: var(--cert-fm-bg);
+  color: var(--cert-fm-text);
+  border: 1px solid var(--cert-fm-border);
+}
+
+.badge-kfi {
+  background: var(--cert-kfi-bg);
+  color: var(--cert-kfi-text);
+  border: 1px solid var(--cert-kfi-border);
+}
+
+.badge-ul {
+  background: var(--cert-ul-bg);
+  color: var(--cert-ul-text);
+  border: 1px solid var(--cert-ul-border);
+}
+
+/* ─── Component Badges ─── */
+.badge-base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  line-height: 1.2;
+}
+
+.badge-soft-red {
+  background: hsla(0, 90%, 45%, 0.08);
+  color: var(--nkt-red);
+  border: 1px solid hsla(0, 90%, 45%, 0.15);
+}
+
+.badge-outline {
+  background: var(--gray-50);
+  color: var(--gray-600);
+  border: 1px solid var(--border-subtle);
+}
+
+/* ─── Animations ─── */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 5px hsla(0, 90%, 45%, 0.15); }
+  50% { box-shadow: 0 0 20px hsla(0, 90%, 45%, 0.25); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+/* ─── Section Spacing ─── */
+.section-spacing {
+  padding-top: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+/* ─── Link Underline Animation ─── */
+.link-underline {
+  position: relative;
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background: var(--nkt-red);
+  transition: width var(--transition-base);
+}
+
+.link-underline:hover::after {
+  width: 100%;
+}
+
+/* ─── Responsive ─── */
+@media (min-width: 1440px) {
+  :root {
+    --container-padding: 3rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --container-padding: 1.5rem;
+    --section-gap: 5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 1.25rem;
+    --section-gap: 3.5rem;
+    --nav-height: 64px;
+  }
 }

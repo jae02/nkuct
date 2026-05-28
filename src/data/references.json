@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ref-001",
+    "client": "Samsung Electronics",
+    "clientKo": "삼성전자",
+    "project": "반도체 FAB 자동소화 시스템 구축",
+    "location": "화성·평택 캠퍼스",
+    "year": 2005,
+    "ongoing": true,
+    "description": "삼성전자 반도체 사업부 다수 FAB에 CABINEX 자동소화 시스템 납품 및 유지보수. CVD, Etching, Diffusion 장비 전반에 적용.",
+    "products": ["cabinex-200", "cabinex-500", "fd-uv3"],
+    "scale": "100+ FAB Lines",
+    "logo": "/images/references/samsung.svg"
+  },
+  {
+    "id": "ref-002",
+    "client": "SK Hynix",
+    "clientKo": "SK하이닉스",
+    "project": "메모리 FAB 통합 방재 시스템",
+    "location": "이천·청주 캠퍼스",
+    "year": 2013,
+    "ongoing": true,
+    "description": "SK하이닉스 메모리 반도체 FAB 전면에 자동소화 및 통합 관제 시스템 도입. SCADA 연동 중앙 관제 구현.",
+    "products": ["cabinex-500", "cp-nkt300", "fd-uv3"],
+    "scale": "80+ FAB Lines",
+    "logo": "/images/references/skhynix.svg"
+  },
+  {
+    "id": "ref-003",
+    "client": "LG Display",
+    "clientKo": "LG디스플레이",
+    "project": "OLED 라인 화재 방호 시스템",
+    "location": "파주·광저우(중국)",
+    "year": 2015,
+    "ongoing": true,
+    "description": "LG Display OLED 패널 생산라인에 대형 장비 전용 소화 시스템 구축. 해외 FAB 포함 통합 방재 솔루션 제공.",
+    "products": ["cabinex-500", "fd-ir2", "cp-nkt300"],
+    "scale": "40+ Lines",
+    "logo": "/images/references/lgdisplay.svg"
+  },
+  {
+    "id": "ref-004",
+    "client": "BOE",
+    "clientKo": "BOE",
+    "project": "디스플레이 FAB 소화 시스템",
+    "location": "중국 다수 지역",
+    "year": 2018,
+    "ongoing": true,
+    "description": "중국 BOE 그룹의 디스플레이 패널 생산 FAB에 Hatsuta 기반 자동소화 시스템 납품. 글로벌 프로젝트 수행.",
+    "products": ["cabinex-200", "cabinex-500"],
+    "scale": "60+ Lines",
+    "logo": "/images/references/boe.svg"
+  },
+  {
+    "id": "ref-005",
+    "client": "DB HiTek",
+    "clientKo": "DB하이텍",
+    "project": "파운드리 FAB 방재 시스템",
+    "location": "부천",
+    "year": 2016,
+    "ongoing": true,
+    "description": "DB하이텍 파운드리 FAB의 자동소화 및 화염감지 시스템 구축.",
+    "products": ["cabinex-200", "fd-uv3"],
+    "scale": "20+ Lines",
+    "logo": "/images/references/dbhitek.svg"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "cabinex-200",
+    "name": "CABINEX-200",
+    "series": "CABINEX",
+    "nameKo": "캐비넥스-200",
+    "category": "suppression",
+    "categoryKo": "자동소화설비",
+    "description": "반도체 장비 내부 자동 CO₂ 소화 시스템. 화재 감지부터 진압까지 0.3초 내 자동 대응.",
+    "descriptionEn": "Automatic CO₂ fire suppression system for semiconductor equipment. Auto-response within 0.3 seconds from detection to suppression.",
+    "applications": ["semiconductor", "display"],
+    "certifications": ["FM", "KFI"],
+    "specs": {
+      "agentType": "CO₂",
+      "capacity": "200L",
+      "detectionTime": "< 0.3s",
+      "operatingTemp": "-20°C ~ 60°C",
+      "pressure": "5.7 MPa",
+      "nozzles": "4 ~ 8",
+      "controlPanel": "NKT-CP200"
+    },
+    "image": "/images/products/cabinex-200.png",
+    "featured": true
+  },
+  {
+    "id": "cabinex-500",
+    "name": "CABINEX-500",
+    "series": "CABINEX",
+    "nameKo": "캐비넥스-500",
+    "category": "suppression",
+    "categoryKo": "자동소화설비",
+    "description": "대형 반도체 장비 및 클린룸 전용 대용량 CO₂ 소화 시스템.",
+    "descriptionEn": "Large-capacity CO₂ suppression system for large semiconductor equipment and cleanrooms.",
+    "applications": ["semiconductor", "cleanroom"],
+    "certifications": ["FM", "KFI", "UL"],
+    "specs": {
+      "agentType": "CO₂",
+      "capacity": "500L",
+      "detectionTime": "< 0.3s",
+      "operatingTemp": "-20°C ~ 60°C",
+      "pressure": "5.7 MPa",
+      "nozzles": "8 ~ 16",
+      "controlPanel": "NKT-CP500"
+    },
+    "image": "/images/products/cabinex-500.png",
+    "featured": true
+  },
+  {
+    "id": "cabinex-duct",
+    "name": "CABINEX-DUCT",
+    "series": "CABINEX",
+    "nameKo": "캐비넥스-덕트",
+    "category": "suppression",
+    "categoryKo": "자동소화설비",
+    "description": "배기덕트 전용 자동소화 시스템. 덕트 내 화재 확산 방지.",
+    "descriptionEn": "Automatic fire suppression system specialized for exhaust ducts. Prevents fire spread within duct systems.",
+    "applications": ["exhaust", "semiconductor"],
+    "certifications": ["FM", "KFI"],
+    "specs": {
+      "agentType": "CO₂",
+      "capacity": "100L",
+      "detectionTime": "< 0.5s",
+      "operatingTemp": "-20°C ~ 80°C",
+      "pressure": "5.7 MPa",
+      "nozzles": "2 ~ 6",
+      "controlPanel": "NKT-CPD100"
+    },
+    "image": "/images/products/cabinex-duct.png",
+    "featured": false
+  },
+  {
+    "id": "fd-uv3",
+    "name": "FD-UV3",
+    "series": "FD",
+    "nameKo": "FD-UV3 자외선 화염감지기",
+    "category": "flame-detector",
+    "categoryKo": "화염감지기",
+    "description": "자외선 기반 고속 화염감지기. 클린룸 환경 최적화.",
+    "descriptionEn": "UV-based high-speed flame detector. Optimized for cleanroom environments.",
+    "applications": ["semiconductor", "cleanroom", "display"],
+    "certifications": ["FM", "KFI"],
+    "specs": {
+      "detectionType": "UV (185-260nm)",
+      "responseTime": "< 0.1s",
+      "detectionRange": "25m",
+      "fieldOfView": "120°",
+      "operatingTemp": "-40°C ~ 75°C",
+      "ingress": "IP66",
+      "output": "Relay / 4-20mA"
+    },
+    "image": "/images/products/fd-uv3.png",
+    "featured": true
+  },
+  {
+    "id": "fd-ir2",
+    "name": "FD-IR2",
+    "series": "FD",
+    "nameKo": "FD-IR2 적외선 화염감지기",
+    "category": "flame-detector",
+    "categoryKo": "화염감지기",
+    "description": "적외선 듀얼 센서 화염감지기. 오작동률 최소화.",
+    "descriptionEn": "Dual IR sensor flame detector. Minimized false alarm rate.",
+    "applications": ["semiconductor", "display", "ess"],
+    "certifications": ["FM"],
+    "specs": {
+      "detectionType": "Dual IR (4.3μm)",
+      "responseTime": "< 0.3s",
+      "detectionRange": "30m",
+      "fieldOfView": "90°",
+      "operatingTemp": "-40°C ~ 85°C",
+      "ingress": "IP67",
+      "output": "Relay / HART"
+    },
+    "image": "/images/products/fd-ir2.png",
+    "featured": false
+  },
+  {
+    "id": "hd-rtd100",
+    "name": "HD-RTD100",
+    "series": "HD",
+    "nameKo": "HD-RTD100 열감지기",
+    "category": "heat-detector",
+    "categoryKo": "열감지기",
+    "description": "차동식 열감지기. 급격한 온도 상승 감지에 최적화.",
+    "descriptionEn": "Rate-of-rise heat detector. Optimized for rapid temperature increase detection.",
+    "applications": ["semiconductor", "cleanroom", "exhaust"],
+    "certifications": ["KFI"],
+    "specs": {
+      "detectionType": "Rate-of-Rise + Fixed Temp",
+      "fixedTemp": "70°C",
+      "rateOfRise": "10°C/min",
+      "operatingTemp": "-10°C ~ 60°C",
+      "ingress": "IP44",
+      "output": "Relay Contact"
+    },
+    "image": "/images/products/hd-rtd100.png",
+    "featured": false
+  },
+  {
+    "id": "cp-nkt300",
+    "name": "CP-NKT300",
+    "series": "CP",
+    "nameKo": "CP-NKT300 통합제어반",
+    "category": "control-panel",
+    "categoryKo": "제어반",
+    "description": "최대 300 Zone 제어 가능한 통합 소화 제어반. SCADA 연동 지원.",
+    "descriptionEn": "Integrated fire suppression control panel supporting up to 300 zones. SCADA integration ready.",
+    "applications": ["semiconductor", "display", "cleanroom", "ess"],
+    "certifications": ["KFI"],
+    "specs": {
+      "zones": "최대 300",
+      "display": "10.1\" LCD Touch",
+      "protocol": "Modbus TCP/IP",
+      "backup": "72시간 배터리",
+      "operatingTemp": "0°C ~ 50°C",
+      "dimensions": "800 x 600 x 250mm"
+    },
+    "image": "/images/products/cp-nkt300.png",
+    "featured": false
+  },
+  {
+    "id": "agent-co2",
+    "name": "NK-CO₂ Pure",
+    "series": "Agent",
+    "nameKo": "NK-CO₂ Pure 소화약제",
+    "category": "agent",
+    "categoryKo": "소화약제",
+    "description": "반도체 전용 고순도 CO₂ 소화약제. 잔여물 0%, 장비 손상 없음.",
+    "descriptionEn": "High-purity CO₂ fire suppression agent for semiconductors. Zero residue, zero equipment damage.",
+    "applications": ["semiconductor", "display", "cleanroom"],
+    "certifications": ["FM", "KFI"],
+    "specs": {
+      "purity": "99.99%",
+      "residue": "0%",
+      "ozoneFriendly": "ODP 0",
+      "gwp": "1",
+      "storageTemp": "-20°C ~ 50°C"
+    },
+    "image": "/images/products/agent-co2.png",
+    "featured": false
+  }
+]
